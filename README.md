@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @bKai2
+- 👋 Hi, I’m @kaiyilmaz
 - 👀 I’m interested in ... stuff.
 - 🌱 I’m currently learning ... things.
 - 💞️ I’m looking to collaborate on ... things.
